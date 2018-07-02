@@ -1,5 +1,4 @@
 # Base Libs Wiki
----
 
 Base libs is a collection of the most essential libraries - vectors, lines, math, etc - for game development in Lua. This is its documentation about how to use the libs efficiently and correctly.
 
