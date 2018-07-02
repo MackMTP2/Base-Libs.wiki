@@ -1,6 +1,6 @@
 ### Base Libs Wiki
-[Vec.lua](./.#veclua)\n
-[Rec.lua](./.#reclua)\n
-[Line.lua](./.#linelua)\n
-[Poly.lua](./.#polylua)\n
+[Vec.lua](./.#veclua)<br>
+[Rec.lua](./.#reclua)<br>
+[Line.lua](./.#linelua)<br>
+[Poly.lua](./.#polylua)<br>
 [OLoad.lua](./.#oloadlua)
